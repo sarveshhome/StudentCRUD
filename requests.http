@@ -1,0 +1,36 @@
+### Create Student
+POST http://localhost:8080/students
+Content-Type: application/json
+
+{
+  "name": "Shashi",
+  "age": 20,
+  "email": "shashi@example.com"
+}
+
+###
+
+### Get All Students
+GET http://localhost:8080/students
+
+###
+
+### Get Student by ID
+GET http://localhost:8080/students/1
+
+###
+
+### Update Student
+PUT http://localhost:8080/students/1
+Content-Type: application/json
+
+{
+  "name": "Shashi Updated",
+  "age": 21,
+  "email": "shashi.updated@example.com"
+}
+
+###
+
+### Delete Student
+DELETE http://localhost:8080/students/1

@@ -1,0 +1,7 @@
+/Users/sarveshkumar/Practice/Java/StudentCRUD/src/main/java/com/student/presentation/controller/StudentController.java
+/Users/sarveshkumar/Practice/Java/StudentCRUD/src/main/java/com/student/application/dto/StudentDTO.java
+/Users/sarveshkumar/Practice/Java/StudentCRUD/src/main/java/com/student/infrastructure/repository/InMemoryStudentRepository.java
+/Users/sarveshkumar/Practice/Java/StudentCRUD/src/main/java/com/student/Main.java
+/Users/sarveshkumar/Practice/Java/StudentCRUD/src/main/java/com/student/application/service/StudentService.java
+/Users/sarveshkumar/Practice/Java/StudentCRUD/src/main/java/com/student/domain/repository/StudentRepository.java
+/Users/sarveshkumar/Practice/Java/StudentCRUD/src/main/java/com/student/domain/model/Student.java
